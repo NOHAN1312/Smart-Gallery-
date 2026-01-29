@@ -1,0 +1,7 @@
+{
+  "name": "Smart Media Gallery",
+  "description": "A high-performance, aesthetic media management application with advanced organization features, folder locking, and intelligent search.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
